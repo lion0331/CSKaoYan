@@ -1,0 +1,21 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="01.02.01/01.02.01.vcxproj" Id="28846084-779f-455e-a115-b8a5eabdeef0" />
+  <Project Path="01.02.02/01.02.02.vcxproj" Id="8b88a799-d54b-42eb-a8cf-16e2d4a1ceb3" />
+  <Project Path="01.02.03/01.02.03.vcxproj" Id="ae7a9f21-6757-4c71-b06a-3bfc22806541" />
+  <Project Path="01.03.01/01.03.01.vcxproj" Id="9e75feab-30a4-4d53-914f-7cc028012f2a" />
+  <Project Path="01.03.02/01.03.02.vcxproj" Id="7558aaaf-9690-4079-9866-2d60a271bfb3" />
+  <Project Path="01.04.01/01.04.01.vcxproj" Id="891d4b60-2b64-4f49-9d3c-f5f843328e98" />
+  <Project Path="01.04.02/01.04.02.vcxproj" Id="0a44d7c1-7953-408f-a812-d336ee2fc801" />
+  <Project Path="01.04.03/01.04.03.vcxproj" Id="ea80c6e2-9d6b-487d-8a92-9e7ce1175c1b" />
+  <Project Path="01.05.01/01.05.01.vcxproj" Id="993dba3d-da0e-408c-bc04-59349a144589" />
+  <Project Path="01.05.02/01.05.02.vcxproj" Id="bce6d10c-bc5a-4a1b-92e8-c5663463285a" />
+  <Project Path="01.06.01/01.06.01.vcxproj" Id="7e2edfa0-6815-4773-ae3a-0fd7fde5776a" />
+  <Project Path="01.06.02/01.06.02.vcxproj" Id="d55ca945-6f8d-4085-8e9f-def9d611dbe0" />
+  <Project Path="01.07.01/01.07.01.vcxproj" Id="b0292765-8071-4e04-8195-582a346270cc" />
+  <Project Path="01.08.01/01.08.01.vcxproj" Id="b01bb327-0c89-43b4-a661-b0336d19532f" />
+  <Project Path="01.08.02/01.08.02.vcxproj" Id="7588d932-cf49-498d-8289-0a480873fa6d" />
+</Solution>
