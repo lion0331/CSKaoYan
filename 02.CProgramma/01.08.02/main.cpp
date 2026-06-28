@@ -1,4 +1,4 @@
-﻿/*
+/*
 C++的引用
 描述
 
@@ -32,7 +32,7 @@ int main(int argc, const char* argv[])
 {
     char* p;
     print(p);
-
+    free(p);
     system("pause");
     return 0;
 }
